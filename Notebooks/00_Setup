@@ -1,0 +1,29 @@
+Your Computer
+│
+├── Python (installed separately)
+│       │
+│       └── Python libraries
+│             ├── pandas
+│             ├── numpy
+│             ├── matplotlib
+│             └── seaborn
+│
+├── PostgreSQL (installed separately)
+│       │
+│       └── Database Server
+│
+├── pgAdmin (installed separately)
+│       │
+│       └── GUI to manage PostgreSQL
+│
+├── Git (installed separately)
+│       │
+│       └── Version control
+│
+└── VS Code (installed separately)
+        │
+        ├── Python Extension
+        ├── PostgreSQL Extension
+        └── Git Integration
+
+        
