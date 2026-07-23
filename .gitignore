@@ -16,3 +16,7 @@ venv/
 .DS_Store
 Thumbs.db
 
+# Ignore dataset files
+Data/Raw/*.csv
+Data/Processed/*.csv
+
