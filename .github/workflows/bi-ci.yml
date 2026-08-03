@@ -1,0 +1,49 @@
+name: Global Retail Analytics CI
+
+on:
+  push:
+    branches:
+      - main
+
+  pull_request:
+    branches:
+      - main
+
+jobs:
+  validate-project:
+
+    runs-on: ubuntu-latest
+
+    steps:
+
+    - name: Checkout Repository
+      uses: actions/checkout@v4
+
+    - name: Verify Repository Structure
+      run: |
+
+        test -f README.md
+
+        test -d Documentation
+        test -d Images
+        test -d Notebooks
+        test -d PowerBI
+        test -d sql
+
+        test -f Documentation/Global_Retail_Analytics_Project_Documentation.pdf
+        test -f Documentation/Global_Retail_Analytics_Project_Documentation.docx
+
+        test -f Images/Project\ Architecture.png
+
+        test -f PowerBI/Global_Retail_Analytics.pbix
+
+        echo "Repository structure verified successfully."
+
+    - name: Set up Python
+      uses: actions/setup-python@v5
+      with:
+        python-version: "3.12"
+
+    - name: Check Python Installation
+      run: python --version
+      
