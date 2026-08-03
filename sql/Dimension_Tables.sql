@@ -14,6 +14,7 @@ FROM public.customers;
 
 SELECT COUNT(*) FROM dw.DimCustomer;  -- 99441
 
+----------------------------------------------------------------
 
 CREATE TABLE dw.DimProduct AS
 
@@ -32,6 +33,7 @@ FROM public.products;
 
 SELECT COUNT(*) FROM dw.DimProduct;  -- 32951
 
+----------------------------------------------------------------
 
 CREATE TABLE dw.DimSeller AS
 
@@ -45,6 +47,7 @@ FROM public.sellers;
 
 SELECT COUNT(*) FROM dw.DimSeller;  -- 3095
 
+----------------------------------------------------------------
 
 CREATE TABLE dw.DimPayment AS
 
@@ -56,7 +59,7 @@ FROM public.payments;
 
 SELECT COUNT(*) FROM dw.DimPayment;  -- 28
 
-
+----------------------------------------------------------------
 
 CREATE TABLE dw.DimDate AS
 
@@ -73,6 +76,6 @@ FROM public.orders
 
 ORDER BY date;
 
-SELECT COUNT(*) FROM dw.DimDate;  -- 634
+SELECT COUNT(*) FROM dw.DimDate;  
 
 

@@ -8,6 +8,8 @@ This project includes data extraction, cleaning, transformation, database design
 
 The objective is to analyze e-commerce sales data and generate meaningful business insights related to revenue, customers, products, payments, and delivery performance.
 
+![CI](https://github.com/spoortiJavali26/GlobalRetailAnalytics/actions/workflows/bi-ci.yml/badge.svg)
+
 
 ## Business Problem
 
@@ -85,8 +87,20 @@ Dashboard screenshots are available in the Images folder.
 - Evaluated payment preferences
 - Measured delivery performance
 
+## Continuous Integration
+
+This project uses **GitHub Actions** to automatically validate the repository whenever changes are pushed to the `main` branch.
+
+The workflow verifies:
+
+- Project folder structure
+- Documentation availability
+- Power BI report file
+- SQL scripts
+- Python environment setup
+
+This helps ensure the repository remains complete and organized. 
 
 ## Author
 
-Spoorti
-
+Spoorti Javali 
