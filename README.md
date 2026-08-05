@@ -98,6 +98,7 @@ The workflow verifies:
 - Power BI report file
 - SQL scripts
 - Python environment setup
+- Scrum Update
 
 This helps ensure the repository remains complete and organized. 
 
